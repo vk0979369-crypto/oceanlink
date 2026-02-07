@@ -1,0 +1,47 @@
+[
+  {
+    "id": "demo-fisher-1",
+    "username": "demo_fisher",
+    "email": "fisher@demo.com",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "fisher",
+    "points": 150,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "demo-buyer-1",
+    "username": "demo_buyer",
+    "email": "buyer@demo.com",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "buyer",
+    "points": 75,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "demo-official-1",
+    "username": "demo_official",
+    "email": "official@demo.com",
+    "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+    "role": "official",
+    "points": 200,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "ad012900-96ad-441d-8e09-3f5230f369bd",
+    "username": "yashdudeja688",
+    "email": "vk0979369@gmail.com",
+    "password": "$2a$10$37BrCUr1r2yssJgH.QKBxOG2H2vDMN8ptEmHDA2vgtq4GtdaiSi6i",
+    "role": "buyer",
+    "points": 10,
+    "createdAt": "2026-02-02T18:20:41.929Z"
+  },
+  {
+    "id": "1dd5744d-82cd-422e-aebb-179fd5e1bd35",
+    "username": "vasugarg557",
+    "email": "vasugarg557@gmail.com",
+    "password": "$2a$10$457J1rPuAebVoRhNCoT52uxOTjK27XSNeTMnT9T0GGLrtWRHlbzn2",
+    "role": "buyer",
+    "points": 0,
+    "createdAt": "2026-02-07T19:06:51.532Z"
+  }
+]

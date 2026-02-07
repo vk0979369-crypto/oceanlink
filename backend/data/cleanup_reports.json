@@ -1,0 +1,46 @@
+[
+  {
+    "id": "report-1",
+    "reporterId": "demo-buyer-1",
+    "reporterName": "demo_buyer",
+    "latitude": 40.7589,
+    "longitude": -73.9851,
+    "description": "Large amount of plastic bottles and bags floating near the shore",
+    "severity": "high",
+    "image": "",
+    "status": "cleaned",
+    "createdAt": "2024-01-10T12:00:00.000Z",
+    "cleanedAt": "2024-01-12T15:30:00.000Z",
+    "cleanedBy": "demo-official-1",
+    "cleanedByName": "demo_official",
+    "cleanupNotes": "Cleanup completed by local environmental team"
+  },
+  {
+    "id": "report-2",
+    "reporterId": "demo-fisher-1",
+    "reporterName": "demo_fisher",
+    "latitude": 40.7505,
+    "longitude": -73.9934,
+    "description": "Fishing nets and debris spotted in fishing area",
+    "severity": "medium",
+    "image": "",
+    "status": "reported",
+    "createdAt": "2024-01-18T09:45:00.000Z",
+    "cleanedAt": null,
+    "cleanedBy": null
+  },
+  {
+    "id": "bfc41172-e831-4f6c-b01f-cc7435d16cf1",
+    "reporterId": "ad012900-96ad-441d-8e09-3f5230f369bd",
+    "reporterName": "yashdudeja688",
+    "latitude": 40.979898069620155,
+    "longitude": -73.73790043959355,
+    "description": "v zmcbsnxasb hs bjzb\n",
+    "severity": "medium",
+    "image": "",
+    "status": "reported",
+    "createdAt": "2026-02-02T19:08:21.755Z",
+    "cleanedAt": null,
+    "cleanedBy": null
+  }
+]

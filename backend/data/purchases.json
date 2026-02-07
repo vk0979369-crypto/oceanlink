@@ -1,0 +1,14 @@
+[
+  {
+    "id": "purchase-1",
+    "listingId": "listing-1",
+    "buyerId": "demo-buyer-1",
+    "sellerId": "demo-fisher-1",
+    "fishType": "Salmon",
+    "quantity": 2.0,
+    "price": 18.50,
+    "totalAmount": 37.00,
+    "status": "completed",
+    "createdAt": "2024-01-16T13:15:00.000Z"
+  }
+]

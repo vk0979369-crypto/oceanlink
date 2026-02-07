@@ -1,0 +1,38 @@
+[
+  {
+    "id": "listing-1",
+    "sellerId": "demo-fisher-1",
+    "fishType": "Salmon",
+    "quantity": 5.5,
+    "price": 18.50,
+    "location": "Pacific Northwest",
+    "description": "Fresh wild-caught salmon, sustainably fished using selective methods.",
+    "image": "",
+    "status": "available",
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "ratings": [
+      {
+        "userId": "demo-buyer-1",
+        "username": "demo_buyer",
+        "rating": 5,
+        "review": "Excellent quality fish, very fresh!",
+        "createdAt": "2024-01-16T14:20:00.000Z"
+      }
+    ],
+    "averageRating": 5
+  },
+  {
+    "id": "listing-2",
+    "sellerId": "demo-fisher-1",
+    "fishType": "Mackerel",
+    "quantity": 8.2,
+    "price": 10.00,
+    "location": "Atlantic Coast",
+    "description": "Sustainably caught mackerel, perfect for grilling.",
+    "image": "",
+    "status": "available",
+    "createdAt": "2024-01-14T08:15:00.000Z",
+    "ratings": [],
+    "averageRating": 0
+  }
+]
