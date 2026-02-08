@@ -9,7 +9,7 @@ const cleanupRoutes = require('./routes/cleanup');
 const chatbotRoutes = require('./routes/chatbot');
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5004;
 
 // Middleware
 app.use(cors());

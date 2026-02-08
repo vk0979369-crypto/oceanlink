@@ -43,5 +43,14 @@
     "role": "buyer",
     "points": 0,
     "createdAt": "2026-02-07T19:06:51.532Z"
+  },
+  {
+    "id": "0a514d5b-8cab-45fc-b0d9-526d7749ac9a",
+    "username": "gtgtd",
+    "email": "bfdfd@gmail.com",
+    "password": "$2a$10$Rahv7Uw19SyYgw1ofZOcgOjUY/rhzWv7JKnrd45H0NaexKG6XVbH.",
+    "role": "buyer",
+    "points": 0,
+    "createdAt": "2026-02-08T03:14:07.018Z"
   }
 ]
