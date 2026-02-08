@@ -52,5 +52,14 @@
     "role": "buyer",
     "points": 0,
     "createdAt": "2026-02-08T03:14:07.018Z"
+  },
+  {
+    "id": "7d34f1d8-ce74-4f09-b6bb-dfaa7261bf07",
+    "username": "vasu",
+    "email": "garg@gmail.com",
+    "password": "$2a$10$GBfgHIPT2FupGktCGPTRqe9DEgZGbro0pYgSugS94AgDcfbtCEOa.",
+    "role": "fisher",
+    "points": 0,
+    "createdAt": "2026-02-08T03:38:54.591Z"
   }
 ]
